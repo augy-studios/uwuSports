@@ -9,7 +9,7 @@ one the browser loads.
 |---|---|
 | [`app.js`](app.js) | Boot, hash routing, event wiring, refresh scheduling. The only module that spans concerns. |
 | [`glass.js`](glass.js) | Says which elements are liquid glass. |
-| [`glass-page.js`](glass-page.js) | The liquid glass itself and the graphics setting. |
+| [`glass-page.js`](glass-page.js), [`glass-blobs.js`](glass-blobs.js) | The liquid glass itself and the graphics setting. |
 | [`theme.js`](theme.js) | The 7 swatch and light/dark/time system. |
 | [`icons.js`](icons.js) | Every icon in the app, as inline SVG strings. |
 | [`ui.js`](ui.js) | Icon hydration, modal open/close, HTML escaping, all time formatting. |
