@@ -19,6 +19,14 @@ in place of an error page.
 | `update-bar-spec.md` | The update prompt bar spec. Source of truth for how a new deploy reaches a reader. |
 | `uwuapps-retrofit-time-mode.md` | The retrofit prompt for time-based mode. Already applied here. |
 
+## Liquid glass
+
+The top bar and the Theme and Search windows are liquid glass; fixture,
+standings and message cards are plain. `main-site/js/glass.js` lists what is glass, and
+the full method is in [`docs/liquid-glass-spec.md`](docs/liquid-glass-spec.md).
+The Theme window has a Graphics setting: High is liquid glass, Low is the look
+without it.
+
 ## Stack
 
 Vanilla HTML, CSS and JavaScript. No framework, no bundler, no build step.

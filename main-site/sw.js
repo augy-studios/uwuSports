@@ -13,7 +13,7 @@
       in the build has moved. Bump it on every deploy that changes anything
       the worker serves. */
 
-const SW_VERSION = "uwusports-2026-09-22-2";
+const SW_VERSION = "uwusports-2026-12-23-1";
 
 const SHELL_CACHE = `uwusports-shell-${SW_VERSION}`;
 const ICON_CACHE = `uwusports-icons-${SW_VERSION}`;
@@ -35,6 +35,9 @@ const SHELL_ASSETS = [
   "/404.css",
   "/css/theme.css",
   "/css/style.css",
+  "/css/liquid-glass.css",
+  "/js/glass.js",
+  "/js/glass-page.js",
   "/js/theme.js",
   "/js/icons.js",
   "/js/ui.js",

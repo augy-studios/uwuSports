@@ -1,10 +1,12 @@
 # css
 
-Two stylesheets, loaded in this order. The order matters: `style.css`
+Three stylesheets: `liquid-glass.css` first, then `theme.css`, then
+`style.css`. The order matters: `style.css`
 consumes tokens that `theme.css` defines.
 
 | File | What it is |
 |---|---|
+| [`liquid-glass.css`](liquid-glass.css) | How the liquid glass looks. |
 | [`theme.css`](theme.css) | The token system. Copied from `uwuapps-theme.md` at the repo root. |
 | [`style.css`](style.css) | Everything specific to uwuSports. |
 

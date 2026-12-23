@@ -61,6 +61,14 @@ Every start time renders in the reader's own timezone, through
 somebody checking a start time against a broadcast can see both. Nothing
 asks for, sends or stores a location.
 
+## Liquid glass
+
+The top bar and the Theme and Search windows are liquid glass; fixture,
+standings and message cards are plain. `js/glass.js` lists what is glass, and
+the full method is in [`../docs/liquid-glass-spec.md`](../docs/liquid-glass-spec.md).
+The Theme window has a Graphics setting: High is liquid glass, Low is the look
+without it.
+
 ## Offline
 
 Four caches, split by what each holds and how long it should live:
